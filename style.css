@@ -4,7 +4,6 @@
 
 .reveal{opacity:0;transform:translateY(16px);transition:opacity .55s ease,transform .55s ease}.reveal.visible{opacity:1;transform:translateY(0)}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}}
 
-/* Подписи к фотографиям: изображения привязаны к конкретным местам Валуйского края. */
 .photo-museum{background-position:center 45%}
 .photo-cathedral{background-position:center 48%}
 .photo-vatutin{background-position:center 50%}
