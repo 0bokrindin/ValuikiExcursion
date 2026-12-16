@@ -3,3 +3,47 @@
 @media(max-width:600px){.topline{font-size:7px;letter-spacing:1px}.site-header{height:70px}.menu-toggle{display:block}.site-header nav{display:none;position:absolute;top:70px;left:0;right:0;background:#f8f4ec;padding:18px 6%;flex-direction:column;gap:15px;border-bottom:1px solid #ded4c2}.site-header nav.open{display:flex}.site-header nav a{font-size:11px}.hero{min-height:570px;height:75vh;background-position:58% center}.hero-content{margin:0 8%}.hero h1{font-size:62px}.hero-seal{display:none}.section-wrap{padding-left:22px;padding-right:22px}.intro{padding-top:75px;padding-bottom:75px}.intro-grid{grid-template-columns:1fr;gap:15px}.timeline{grid-template-columns:repeat(2,1fr);gap:22px 0;margin-top:45px}.time-item:nth-child(2){border:0}.places-section,.route-section{padding:75px 0}.places-grid{grid-template-columns:1fr}.place-photo{height:220px}.place-body p{min-height:0}.map-section{padding-top:75px;padding-bottom:75px}.map-frame{height:340px;border-width:6px}.map-under{gap:10px;flex-direction:column}.route-stop{grid-template-columns:45px 1fr 20px;padding:17px 4px}.route-stop b{font-size:19px}.quote-band{padding:65px 22px}.quote-band blockquote{font-size:27px}footer{grid-template-columns:1fr;padding:35px 7% 22px;gap:12px}footer .footer-links{flex-wrap:wrap}.copyright{grid-column:auto}}
 
 .reveal{opacity:0;transform:translateY(16px);transition:opacity .55s ease,transform .55s ease}.reveal.visible{opacity:1;transform:translateY(0)}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}}
+
+
+/* Переключатель светлой и тёмной темы */
+.header-controls{display:flex;align-items:center;gap:10px}
+.theme-toggle{width:38px;height:38px;border:1px solid #cbbda7;background:transparent;color:#59472e;border-radius:50%;font-size:21px;line-height:1;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.theme-toggle:hover{background:#eee5d7}
+body,.site-header,.intro,.places-section,.map-section,.route-section,.place-card,.map-frame,footer{transition:background-color .25s ease,color .25s ease}
+body[data-theme="dark"]{background:#171916;color:#e8e4da}
+body[data-theme="dark"] .site-header{background:#20231f;border-color:#3c4139}
+body[data-theme="dark"] .brand,body[data-theme="dark"] .footer-brand{color:#eee8dc}
+body[data-theme="dark"] .brand small{color:#b4a991}
+body[data-theme="dark"] .site-header nav a{color:#d8d0c1}
+body[data-theme="dark"] .theme-toggle{border-color:#77705f;color:#f0d7a8}
+body[data-theme="dark"] .theme-toggle:hover{background:#353a32}
+body[data-theme="dark"] .intro,body[data-theme="dark"] .map-section{background:#171916}
+body[data-theme="dark"] .intro h2,body[data-theme="dark"] .section-heading h2{color:#eee8dc}
+body[data-theme="dark"] .intro-copy p{color:#c3bdae}
+body[data-theme="dark"] .intro-copy .lead{color:#e1d8c8}
+body[data-theme="dark"] .timeline{border-color:#45483f}
+body[data-theme="dark"] .time-item{border-color:#45483f}
+body[data-theme="dark"] .time-item span{color:#c1b9a9}
+body[data-theme="dark"] .places-section{background:#242821}
+body[data-theme="dark"] .place-card{background:#30352d;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+body[data-theme="dark"] .place-body h3{color:#f0e8d9}
+body[data-theme="dark"] .place-body p,body[data-theme="dark"] .section-heading p{color:#c5c0b3}
+body[data-theme="dark"] .photo-note{color:#bcb5a7}
+body[data-theme="dark"] .map-frame{border-color:#30352d}
+body[data-theme="dark"] .map-frame iframe{filter:grayscale(.25) brightness(.82) contrast(1.05)}
+body[data-theme="dark"] .map-under{color:#c4bcad}
+body[data-theme="dark"] .route-section{background:#111410}
+body[data-theme="dark"] .route-section .section-heading h2{color:#f0e8d9}
+body[data-theme="dark"] .route-section .section-heading p,body[data-theme="dark"] .route-note{color:#c4bcad}
+body[data-theme="dark"] .route-list,body[data-theme="dark"] .route-stop{border-color:#44483f}
+body[data-theme="dark"] .route-stop{color:#eee8dc}
+body[data-theme="dark"] .route-stop:hover{background:#252a23}
+body[data-theme="dark"] .quote-band{background:#62523a;color:#fff0d6}
+body[data-theme="dark"] footer{background:#0d100d}
+@media(max-width:600px){
+  .header-controls{margin-left:auto}
+  .site-header{position:relative}
+  .site-header nav{background:#f8f4ec}
+  body[data-theme="dark"] .site-header nav{background:#20231f;border-color:#3c4139}
+  body[data-theme="dark"] .menu-toggle{color:#eee8dc}
+}
